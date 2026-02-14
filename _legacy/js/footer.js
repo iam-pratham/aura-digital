@@ -1,1 +1,0 @@
-// Footer explosion effect removed
